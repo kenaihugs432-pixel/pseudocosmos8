@@ -8,8 +8,8 @@
   </head>
   <body>
     <model-viewer
-      src="pitts.glb"
-      ios-src="pitts.usdz"
+      src="thomson.glb"
+      ios-src="thomson.usdz"
       alt="Modelo AR - fallback"
       ar
       ar-modes="scene-viewer webxr quick-look"
